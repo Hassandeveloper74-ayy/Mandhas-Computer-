@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="logo.png">
+    <title>Mandhas Computer | Home</title>
+</head>
+<body>
+    <div class="main-container">
+        <div class="navbar">
+            <a href="index.html" class="logo" data-aos="zoom-in" data-aos-duration="1000" >
+                <img src="logo-removebg-preview.png" alt="">
+            </a>
+            <ul id="sidemenu">
+                <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a href="index.html" class="active">Home</a></li>
+                <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="about.html">About</a></li>
+                <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="location.html">Location</a></li>
+                <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500"><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-btn" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="700">
+                <a href="tel:+923009259013" class="login-btn">Contact Us</a>
+                <button id="toggleBtn" class="toggle-btn">
+                    <img src="bar-icon.svg" alt="">
+                </button>
+            </div>
+        </div>
+            <div class="bottom-content">
+                <div class="bottom-left">
+                    <h1 data-aos="fade-right" data-aos-duration="1000" data-aos-delay="900">Your  Technology <br>deserve <br> the best</h1>
+                    <p data-aos="fade-left" data-aos-duration="1000" data-aos-delay="1100">At Mandhas Computer, we specialize in computer sales, purchasing, professional repair services & Networking. From brand-new and used laptops and desktops to high-quality accessories, we offer reliable products at competitive prices. Our expert technicians provide fast and trusted repair solutions to keep your devices running smoothly. Whether you’re buying, selling, or repairing, Mandhas Computer is your complete technology solution.</p>
+                    <div class="btn-sec">
+                     <button data-aos="fade-right" data-aos-duration="1000" data-aos-delay="1300" class="aos-init aos-animate">Contact Us</button>
+                           <button data-aos="fade-left" data-aos-duration="1000" data-aos-delay="1300">About Us</button> 
+                      
+                    </div>
+                </div>
+                <div class="bottom-right">
+                    <img src="bg-effact.png" alt="" class="bg-effect" data-aos="zoom-in" data-aos-duration="2000">
+                    <img src="download__1___1_-removebg-preview.png" alt="" class="shoes-img" data-aos="zoom-out" data-aos-duration="2000">
+                </div>
+             
+            </div>
+            <footer><a href="https://hassandeveloper74-ayy.github.io/My-porfolio/"> © 2025 All Right Reserves | ZYLO TECH </a></footer> 
+    </div>
+    <script>
+        const toggleBtn = document.getElementById("toggleBtn")
+        const sideMenu = document.getElementById("sidemenu")
+
+        toggleBtn.addEventListener("click", () => {
+            sideMenu.classList.toggle("active")
+        })
+    </script>
+      <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+      <script>
+        AOS.init({offset:0});
+      </script>
+</body>
+</html>
